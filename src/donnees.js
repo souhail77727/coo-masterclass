@@ -1,0 +1,20 @@
+/* Tout ce qui n'a pas besoin de la page : sauvegarde, moteurs UML, contenu et correction. Les tests l'importent aussi. */
+import "./sauvegarde.js";
+import "./moteur/cas-utilisation.js";
+import "./moteur/graphes.js";
+import "./moteur/sequences.js";
+import "./contenu/chapitre-1.js";
+import "./correction/faits.js";
+import "./contenu/chapitres.js";
+import "./contenu/chapitre-2.js";
+import "./contenu/chapitre-3.js";
+import "./contenu/chapitre-4.js";
+import "./contenu/cas-chapitre-1.js";
+import "./contenu/cas-officiels.js";
+import "./contenu/cas-originaux.js";
+import "./contenu/examens.js";
+import "./contenu/masterclass.js";
+import "./contenu/typographie.js";
+import "./contenu/attendus.js";
+import "./correction/textes.js";
+import "./correction/correction.js";
