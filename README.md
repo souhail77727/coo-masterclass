@@ -77,6 +77,8 @@ Lance `npm test` après une modification : les solutions de référence doivent 
 
 ## Mettre en ligne
 
-`npm run build`, puis dépose le contenu de `dist/` chez n'importe quel hébergeur de sites statiques (Netlify, GitHub Pages, Vercel, un hébergement classique). Rien d'autre à configurer. Chaque visiteur aura sa propre progression dans son navigateur.
+Le site est publié sur Netlify : <https://coo-masterclass.netlify.app>. `netlify.toml` contient les réglages (`npm run build`, puis le dossier `dist/`).
 
-Le contenu reprend des supports de cours : demande l'accord de l'enseignante avant de rendre le site public.
+Le dossier `dist/` marche aussi chez n'importe quel autre hébergeur de sites statiques. Chaque visiteur a sa propre progression, gardée dans son navigateur.
+
+Le site demande aux moteurs de recherche de ne pas l'afficher, car le contenu reprend des supports de cours. Toute personne qui a le lien peut l'ouvrir.
